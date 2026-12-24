@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#08111e" />
+  <meta name="description" content="BT Kishore — Full-Stack Developer building responsive websites and useful digital experiences." />
+  <title>BT Kishore — Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="BT Kishore home"><span class="brand-mark">BT</span><span>KISHORE</span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="nav" id="nav">
+      <a class="nav-link active" href="#home">Home</a>
+      <a class="nav-link" href="#about">About</a>
+      <a class="nav-link" href="#skills">Skills</a>
+      <a class="nav-link" href="#projects">Projects</a>
+      <a class="nav-contact" href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-visual">
+        <!-- Replace profile.jpg with your own image in the assets folder. -->
+        <div class="portrait-frame">
+          <img src="WhatsApp_Image_2026-02-01_at_4.58.20_PM-removebg-preview.png" alt="BT Kishore profile photo" onerror="this.style.display='none'; this.parentElement.classList.add('portrait-fallback');" />
+          <div class="portrait-placeholder"><span>BT</span><small>ADD YOUR PHOTO</small></div>
+          <div class="portrait-index">01 / PROFILE</div>
+        </div>
+        <div class="availability"><span class="pulse-dot"></span> Open to thoughtful projects</div>
+        <div class="visual-ring" aria-hidden="true"></div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">// DESIGNING THE INTERFACE. &nbsp; ENGINEERING THE SYSTEM.</p>
+        <p class="intro-name">BT KISHORE</p>
+        <h1>Full-Stack<br /><span>Developer.</span></h1>
+        <p class="hero-description">I build responsive websites and powerful web applications that turn your ideas into useful digital experiences.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View Projects <span>↗</span></a>
+          <a class="button button-secondary" href="#contact">Let’s Work Together</a>
+        </div>
+        <div class="hero-meta">
+          <div><span>FRONT END</span><p>Responsive interfaces</p></div>
+          <div><span>BACK END</span><p>Reliable application logic</p></div>
+          <div><span>APPROACH</span><p>Clear, useful experiences</p></div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <section class="section section-wrap about-section" id="about">
+      <div class="section-kicker">01 — ABOUT</div>
+      <div class="about-layout">
+        <h2>Curious mind.<br /><span>Practical builder.</span></h2>
+        <div class="about-copy">
+          <p class="lead">I’m Kishore, an IT student and developer interested in building digital products from idea to implementation.</p>
+          <p>I enjoy working across front-end development, UI/UX design and AI-powered applications. My focus is on creating clean interfaces, solving real problems and continuously improving through hands-on projects.</p>
+          <div class="about-facts">
+            <div><strong>01</strong><span>UI & UX focused</span></div>
+            <div><strong>02</strong><span>Project-driven learning</span></div>
+            <div><strong>03</strong><span>Always exploring</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-wrap" id="skills">
+      <div class="section-heading"><div><div class="section-kicker">02 — CAPABILITIES</div><h2>Tools I use to<br /><span>make things work.</span></h2></div><p>A growing toolkit for designing, developing and shipping digital experiences.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><span class="skill-number">01</span><h3>Frontend</h3><p>Building accessible, responsive and polished interfaces.</p><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Bootstrap</span><span>React basics</span></div></article>
+        <article class="skill-card"><span class="skill-number">02</span><h3>Backend & Data</h3><p>Connecting interfaces with application logic and data.</p><div class="tags"><span>Python</span><span>Java</span><span>FastAPI</span><span>MySQL</span><span>REST APIs</span></div></article>
+        <article class="skill-card"><span class="skill-number">03</span><h3>AI & Computer Vision</h3><p>Exploring machine learning through practical applications.</p><div class="tags"><span>OpenCV</span><span>PyTorch</span><span>MediaPipe</span><span>NumPy</span></div></article>
+        <article class="skill-card"><span class="skill-number">04</span><h3>Design & Workflow</h3><p>Turning early ideas into clear visual systems and deliverables.</p><div class="tags"><span>UI/UX</span><span>Photoshop</span><span>Figma</span><span>Git</span><span>VS Code</span></div></article>
+      </div>
+    </section>
+
+    <section class="section section-wrap projects-section" id="projects">
+      <div class="section-heading"><div><div class="section-kicker">03 — SELECTED WORK</div><h2>Ideas turned into<br /><span>working projects.</span></h2></div><p>A selection of development and AI projects I’ve worked on.</p></div>
+      <div class="projects-grid">
+        <article class="project-card project-featured"><div class="project-top"><span>01 / AI & MOBILE</span><span class="project-arrow">↗</span></div><div class="project-art eye-art"><div class="eye-orbit"></div><div class="eye-label">EYE<span>AI</span></div></div><div class="project-info"><div><h3>EyeAI — Eye Disease Screening</h3><p>A fundus-image screening project exploring deep learning for eye-condition classification.</p></div><div class="tags"><span>Python</span><span>PyTorch</span><span>FastAPI</span><span>Expo</span></div></div></article>
+        <article class="project-card"><div class="project-top"><span>02 / COMPUTER VISION</span><span class="project-arrow">↗</span></div><div class="project-art attendance-art"><div class="scan-corners"></div><div class="scan-face">◎</div><span>VISION / ATTENDANCE</span></div><div class="project-info"><div><h3>AI Classroom Attendance</h3><p>A face-recognition attendance concept with camera integration and a web dashboard.</p></div><div class="tags"><span>Python</span><span>OpenCV</span><span>InsightFace</span><span>MySQL</span></div></div></article>
+        <article class="project-card"><div class="project-top"><span>03 / E-COMMERCE</span><span class="project-arrow">↗</span></div><div class="project-art cashew-art"><div class="cashew-symbol">F<span>P</span></div><span>FAMOUS PANRUTI CASHEWS</span></div><div class="project-info"><div><h3>Famous Panruti Cashews</h3><p>A product-focused brand website concept for showcasing cashew varieties and enquiries.</p></div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>UI/UX</span></div></div></article>
+      </div>
+    </section>
+
+    <section class="section section-wrap contact-section" id="contact">
+      <div class="section-kicker">04 — CONTACT</div>
+      <div class="contact-layout">
+        <div class="contact-copy"><h2>Have an idea?<br /><span>Let’s make it real.</span></h2><p>Share what you’re planning and the features that matter most. Tell me a little about your project and I’ll get back to you.</p><div class="contact-note">FROM FIRST IDEA <span>→</span> TO USEFUL PRODUCT</div></div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-heading"><span>PROJECT ENQUIRY</span><span class="form-status"><i></i> AVAILABLE FOR DISCUSSION</span></div>
+          <div class="form-row"><label for="full-name">Your name <b>*</b></label><input id="full-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required /></div>
+          <div class="form-row"><label for="email">Email address <b>*</b></label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" required /></div>
+          <div class="form-row"><label for="subject">Project type</label><select id="subject" name="project_type"><option value="Website development">Website development</option><option value="Web application">Web application</option><option value="UI/UX design">UI/UX design</option><option value="AI / ML project">AI / ML project</option><option value="Other">Other</option></select></div>
+          <div class="form-row"><label for="message">Project requirements <b>*</b></label><textarea id="message" name="message" rows="5" placeholder="Tell me about your idea, goals and requirements..." required></textarea></div>
+          <input type="text" name="_gotcha" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true" />
+          <button class="button button-primary submit-button" type="submit"><span class="button-label">Send Enquiry</span><span class="button-icon">↗</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite">Your details will only be used to respond to this enquiry.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap"><a class="brand" href="#home"><span class="brand-mark">BT</span><span>KISHORE</span></a><span>DESIGNED & BUILT WITH INTENTION.</span><a href="#home">BACK TO TOP ↑</a><small>© <span id="year"></span> BT KISHORE. ALL RIGHTS RESERVED.</small></footer>
+</body>
+</html>
